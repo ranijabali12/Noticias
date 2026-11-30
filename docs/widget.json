@@ -1,79 +1,79 @@
 {
- "edicao": "29/11",
+ "edicao": "30/11",
  "total": 15,
  "itens": [
   {
-   "t": "Inmet emite alerta de chuvas e risco de alagamentos em 11 estados",
+   "t": "Lula anuncia Alckmin como ministro da Segurança Pública",
+   "f": 9,
+   "u": false
+  },
+  {
+   "t": "STF forma maioria para manter passaportes de Flávio Bolsonaro cancelados",
+   "f": 7,
+   "u": true
+  },
+  {
+   "t": "Helicóptero do Samu cai em Rolândia, no Paraná, e deixa três feridos",
+   "f": 5,
+   "u": false
+  },
+  {
+   "t": "Fachin diz que STF decidirá sobre relatoria do Master ainda este ano",
    "f": 4,
    "u": true
   },
   {
-   "t": "Fachin diz que não cabe a ele sugerir nomes para Lula indicar ao STF",
+   "t": "Justiça suspende cobrança de R$ 862 milhões em dívidas do Corinthians",
+   "f": 3,
+   "u": true
+  },
+  {
+   "t": "PF indicia Vorcaro e integrantes da ‘Turma’ por organização criminosa",
    "f": 3,
    "u": false
   },
   {
-   "t": "Por que fazer refeições com outras pessoas faz tão bem à saúde?",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Não aceitamos anistia a quem planejou golpe, diz presidente do PT antes de reunião de Lula com PL",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Espanha vai às urnas em eleição que pode fortalecer a direita",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Exército de Israel pedirá pela 1ª vez pena de morte para palestino sob nova lei",
+   "t": "Israel instalará 200 mil chips da Nvidia em data centers até 2030",
    "f": 2,
    "u": false
   },
   {
-   "t": "O que está em jogo para brasileiros na eleição da Espanha",
+   "t": "Juiz dos EUA suspende execução por fuzilamento de militar condenado por massacre",
+   "f": 2,
+   "u": true
+  },
+  {
+   "t": "Dívida pública federal cresce 1,25% em outubro, diz Tesouro",
    "f": 2,
    "u": false
   },
   {
-   "t": "Por que o caçador que sobreviveu a um ataque de urso e inspirou filme com DiCaprio ainda fascina historiadores",
+   "t": "Mulher pede “pizza” pelo 190 para denunciar agressões do companheiro em SP",
    "f": 2,
    "u": false
   },
   {
-   "t": "Associação de Alzheimer critica fala de Lula sobre FHC",
+   "t": "O que se sabe sobre a jogadora brasileira presa na Rússia",
    "f": 2,
    "u": false
   },
   {
-   "t": "As mensagens desesperadas de mulheres no corredor da morte no Irã: 'Enquanto eu estiver viva, tenho esperança'",
+   "t": "Escala 5×2: empresas começam a informar mudança ao governo nesta terça (1º)",
    "f": 2,
    "u": false
   },
   {
-   "t": "Mortes por Ebola na RD Congo ultrapassam 6 mil, mostram dados do governo",
+   "t": "Dólar sobe 0,95% e fecha novembro em R$ 5,56",
    "f": 2,
    "u": false
   },
   {
-   "t": "Debaixo d’água, Matias Barbosa decreta situação de emergência; VÍDEO",
+   "t": "Europa planeja guerra contra Rússia em até 5 anos, diz chanceler russo",
    "f": 2,
    "u": false
   },
   {
-   "t": "Justiça mantém prisão preventiva do atacante David Corrêa, do Vasco",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "O que aconteceu com o irmão de Fábio Assunção, que morreu na última quarta",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "Referendo na Suíça aprova flexibilizar exportação de armas",
+   "t": "Extrema esquerda perde na Espanha",
    "f": 2,
    "u": false
   }
