@@ -1,79 +1,79 @@
 {
- "edicao": "30/11",
+ "edicao": "02/12",
  "total": 15,
  "itens": [
   {
-   "t": "Lula anuncia Alckmin como ministro da Segurança Pública",
-   "f": 9,
-   "u": false
-  },
-  {
-   "t": "STF forma maioria para manter passaportes de Flávio Bolsonaro cancelados",
-   "f": 7,
-   "u": true
-  },
-  {
-   "t": "Helicóptero do Samu cai em Rolândia, no Paraná, e deixa três feridos",
-   "f": 5,
-   "u": false
-  },
-  {
-   "t": "Fachin diz que STF decidirá sobre relatoria do Master ainda este ano",
+   "t": "Morre Warren Buffett, investidor lendário, aos 96 anos",
    "f": 4,
-   "u": true
+   "u": false
   },
   {
-   "t": "Justiça suspende cobrança de R$ 862 milhões em dívidas do Corinthians",
+   "t": "Força-tarefa da Interpol vai atuar nos 12 países da América do Sul",
+   "f": 4,
+   "u": false
+  },
+  {
+   "t": "China prorroga isenção de visto para brasileiros até 2028",
    "f": 3,
+   "u": false
+  },
+  {
+   "t": "Como impacto de meteorito gigante há 200 milhões de anos criou maravilha da natureza no Hemisfério Norte",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "Moraes determina devolução de passaporte da filha de Eustáquio",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "Acordo com UE avança, mas tensões entre Lula e Milei desafiam Mercosul",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "PF investiga esquema de pirâmide com criptomoedas",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "Jorginho, do Flamengo, é flagrado no antidoping da Conmebol",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "CEO da Nvidia deixa Congresso dos EUA após mais de 11 horas de depoimento",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "Colonos israelenses atacam igrejas cristãs na Cisjordânia ocupada",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "Tarcísio anuncia mãe de Isabella Nardoni como secretária em São Paulo",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "MPE se manifesta a favor de reprovar contas do presidente do PT em SP",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "Ditadora anuncia novos indultos para presos políticos na Venezuela",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "Caso Ueno Bank: esposa de Santiago Peña é presa no Paraguai",
+   "f": 2,
    "u": true
   },
   {
-   "t": "PF indicia Vorcaro e integrantes da ‘Turma’ por organização criminosa",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Israel instalará 200 mil chips da Nvidia em data centers até 2030",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "Juiz dos EUA suspende execução por fuzilamento de militar condenado por massacre",
-   "f": 2,
-   "u": true
-  },
-  {
-   "t": "Dívida pública federal cresce 1,25% em outubro, diz Tesouro",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "Mulher pede “pizza” pelo 190 para denunciar agressões do companheiro em SP",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "O que se sabe sobre a jogadora brasileira presa na Rússia",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "Escala 5×2: empresas começam a informar mudança ao governo nesta terça (1º)",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "Dólar sobe 0,95% e fecha novembro em R$ 5,56",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "Europa planeja guerra contra Rússia em até 5 anos, diz chanceler russo",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "Extrema esquerda perde na Espanha",
+   "t": "Lula oferece normalidade",
    "f": 2,
    "u": false
   }
