@@ -1,79 +1,79 @@
 {
- "edicao": "02/12",
+ "edicao": "03/12",
  "total": 15,
  "itens": [
   {
-   "t": "Morre Warren Buffett, investidor lendário, aos 96 anos",
-   "f": 4,
-   "u": false
-  },
-  {
-   "t": "Força-tarefa da Interpol vai atuar nos 12 países da América do Sul",
-   "f": 4,
-   "u": false
-  },
-  {
-   "t": "China prorroga isenção de visto para brasileiros até 2028",
+   "t": "Alemanha convoca embaixador russo após ataque com drone em Kiev",
    "f": 3,
    "u": false
   },
   {
-   "t": "Como impacto de meteorito gigante há 200 milhões de anos criou maravilha da natureza no Hemisfério Norte",
+   "t": "Com Lula, Congresso promulga PEC da Segurança Pública nesta quinta-feira",
+   "f": 3,
+   "u": true
+  },
+  {
+   "t": "Senado aprova projeto que proíbe alterações na Bíblia",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "Justiça condena policiais, advogado e empresário delatados por Gritzbach",
    "f": 2,
    "u": false
   },
   {
-   "t": "Moraes determina devolução de passaporte da filha de Eustáquio",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "Acordo com UE avança, mas tensões entre Lula e Milei desafiam Mercosul",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "PF investiga esquema de pirâmide com criptomoedas",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "Jorginho, do Flamengo, é flagrado no antidoping da Conmebol",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "CEO da Nvidia deixa Congresso dos EUA após mais de 11 horas de depoimento",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "Colonos israelenses atacam igrejas cristãs na Cisjordânia ocupada",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "Tarcísio anuncia mãe de Isabella Nardoni como secretária em São Paulo",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "MPE se manifesta a favor de reprovar contas do presidente do PT em SP",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "Ditadora anuncia novos indultos para presos políticos na Venezuela",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "Caso Ueno Bank: esposa de Santiago Peña é presa no Paraguai",
+   "t": "PGR pode pedir investigação de ministros do STF no caso Master",
    "f": 2,
    "u": true
   },
   {
-   "t": "Lula oferece normalidade",
+   "t": "Lula adia indicação ao STF para 2027 após reunião com Alcolumbre",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "Governo deve concluir PEC da segunda rodada do ajuste fiscal nesta quinta",
+   "f": 2,
+   "u": true
+  },
+  {
+   "t": "Produção industrial recua 0,2% em outubro, diz IBGE",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "Advogado da Nvidia contradiz depoimento de Huang, dizem deputados",
+   "f": 2,
+   "u": true
+  },
+  {
+   "t": "Direita e extrema direita iniciam negociações para formar governo na Espanha",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "PF bloqueia R$ 11,3 mi em operação contra fraude tributária",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "Homem é morto a tiros na Zona Norte de Aracaju",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "Facções estão em mais da metade das cidades da Amazônia Legal, diz estudo",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "Harry e Meghan têm pedido por mais proteção policial negado no Reino Unido",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "As lições de Warren Buffett para investidores na era da IA",
    "f": 2,
    "u": false
   }
