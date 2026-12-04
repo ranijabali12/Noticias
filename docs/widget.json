@@ -1,79 +1,79 @@
 {
- "edicao": "03/12",
+ "edicao": "04/12",
  "total": 15,
  "itens": [
   {
-   "t": "Alemanha convoca embaixador russo após ataque com drone em Kiev",
+   "t": "Resumão diário #2258: Moraes vota para manter Lei da Dosimetria, que pode reduzir pena de Bolsonaro; Pobreza no Brasil cai ao menor nível desde 2012, diz IBGE; Governo define regras da 6x1 em profissões com regimes especiais; e mais",
+   "f": 5,
+   "u": true
+  },
+  {
+   "t": "STF tem quatro votos para manter lei da dosimetria, que pode reduzir pena de Bolsonaro; acompanhe o julgamento",
+   "f": 5,
+   "u": false
+  },
+  {
+   "t": "Roger Waters é confirmado na cerimônia de posse de Lula",
+   "f": 4,
+   "u": false
+  },
+  {
+   "t": "Não gostei das eleições no Brasil, mas gosto do Lula, diz Trump",
+   "f": 4,
+   "u": false
+  },
+  {
+   "t": "Zanin vota pela inconstitucionalidade em escolas cívico-militares de Tarcísio",
+   "f": 4,
+   "u": false
+  },
+  {
+   "t": "TSE tem maioria para aprovar sem ressalvas contas de Lula e Alckmin",
    "f": 3,
    "u": false
   },
   {
-   "t": "Com Lula, Congresso promulga PEC da Segurança Pública nesta quinta-feira",
-   "f": 3,
-   "u": true
-  },
-  {
-   "t": "Senado aprova projeto que proíbe alterações na Bíblia",
+   "t": "Christine Lagarde vai assumir a presidência do Fórum Econômico Mundial",
    "f": 3,
    "u": false
   },
   {
-   "t": "Justiça condena policiais, advogado e empresário delatados por Gritzbach",
+   "t": "Segundo leilão de baterias contrata mais 824 MW e R$5,5 bi em investimentos",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "Balança comercial tem superávit de US$ 7,6 bi em novembro, alta de 33%",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "Lula diz que Brasil negociará com outros países fora do Mercosul",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "Plenário da Câmara aprova PEC sobre direitos da primeira infância",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "Incêndio em centro nuclear na Rússia: o que se sabe sobre incidente que matou 5 pessoas",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "Lula diz que ficou feliz com derrotas de Trump e Netanyahu",
    "f": 2,
    "u": false
   },
   {
-   "t": "PGR pode pedir investigação de ministros do STF no caso Master",
-   "f": 2,
-   "u": true
-  },
-  {
-   "t": "Lula adia indicação ao STF para 2027 após reunião com Alcolumbre",
+   "t": "Europa 'difama' carne do Mercosul para mascarar baixa competitividade, diz Lula",
    "f": 2,
    "u": false
   },
   {
-   "t": "Governo deve concluir PEC da segunda rodada do ajuste fiscal nesta quinta",
-   "f": 2,
-   "u": true
-  },
-  {
-   "t": "Produção industrial recua 0,2% em outubro, diz IBGE",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "Advogado da Nvidia contradiz depoimento de Huang, dizem deputados",
-   "f": 2,
-   "u": true
-  },
-  {
-   "t": "Direita e extrema direita iniciam negociações para formar governo na Espanha",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "PF bloqueia R$ 11,3 mi em operação contra fraude tributária",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "Homem é morto a tiros na Zona Norte de Aracaju",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "Facções estão em mais da metade das cidades da Amazônia Legal, diz estudo",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "Harry e Meghan têm pedido por mais proteção policial negado no Reino Unido",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "As lições de Warren Buffett para investidores na era da IA",
+   "t": "O que Musk pretende alcançar com fusão da Tesla e SpaceX",
    "f": 2,
    "u": false
   }
