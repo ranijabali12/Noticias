@@ -1,79 +1,79 @@
 {
- "edicao": "04/12",
+ "edicao": "05/12",
  "total": 15,
  "itens": [
   {
-   "t": "Resumão diário #2258: Moraes vota para manter Lei da Dosimetria, que pode reduzir pena de Bolsonaro; Pobreza no Brasil cai ao menor nível desde 2012, diz IBGE; Governo define regras da 6x1 em profissões com regimes especiais; e mais",
-   "f": 5,
+   "t": "Prefeitura de SP afasta fiscais de contratos da decoração de Natal",
+   "f": 6,
+   "u": false
+  },
+  {
+   "t": "Bolsonaro deve deixar hospital neste sábado, diz Michelle",
+   "f": 4,
+   "u": false
+  },
+  {
+   "t": "EUA autorizam fuzilamento de autor de massacre em base militar",
+   "f": 4,
    "u": true
   },
   {
-   "t": "STF tem quatro votos para manter lei da dosimetria, que pode reduzir pena de Bolsonaro; acompanhe o julgamento",
-   "f": 5,
-   "u": false
-  },
-  {
-   "t": "Roger Waters é confirmado na cerimônia de posse de Lula",
+   "t": "Planalto anuncia Roger Waters na posse de Lula",
    "f": 4,
    "u": false
   },
   {
-   "t": "Não gostei das eleições no Brasil, mas gosto do Lula, diz Trump",
-   "f": 4,
-   "u": false
-  },
-  {
-   "t": "Zanin vota pela inconstitucionalidade em escolas cívico-militares de Tarcísio",
-   "f": 4,
-   "u": false
-  },
-  {
-   "t": "TSE tem maioria para aprovar sem ressalvas contas de Lula e Alckmin",
+   "t": "Comboio de María Corina Machado é atacado com pedras e garrafas na Venezuela",
    "f": 3,
    "u": false
   },
   {
-   "t": "Christine Lagarde vai assumir a presidência do Fórum Econômico Mundial",
+   "t": "Definição de nova pena a Bolsonaro dependerá do STF após julgamento da Lei da Dosimetria",
    "f": 3,
-   "u": false
+   "u": true
   },
   {
-   "t": "Segundo leilão de baterias contrata mais 824 MW e R$5,5 bi em investimentos",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Balança comercial tem superávit de US$ 7,6 bi em novembro, alta de 33%",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Lula diz que Brasil negociará com outros países fora do Mercosul",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Plenário da Câmara aprova PEC sobre direitos da primeira infância",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Incêndio em centro nuclear na Rússia: o que se sabe sobre incidente que matou 5 pessoas",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Lula diz que ficou feliz com derrotas de Trump e Netanyahu",
+   "t": "Atriz Aline Fanju revela diagnóstico de câncer e fala sobre o tratamento",
    "f": 2,
    "u": false
   },
   {
-   "t": "Europa 'difama' carne do Mercosul para mascarar baixa competitividade, diz Lula",
+   "t": "Google e Mozilla vão abandonar padrão criptográfico após alerta de agência",
    "f": 2,
    "u": false
   },
   {
-   "t": "O que Musk pretende alcançar com fusão da Tesla e SpaceX",
+   "t": "Arqueólogos descobrem tumbas reais maias intactas na Guatemala",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "Google divulgou propaganda eleitoral e descumpriu regras do TSE, diz estudo",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "A nova onda de infecções por HIV na América Latina: 'Pensamos que é uma epidemia do passado e baixamos a guarda'",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "SUS: Mais Médicos Especialistas supera meta e chega a 2.036 contratos",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "Além do 'cérebro de grávida': gestação transforma o cérebro das mulheres por anos após o parto",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "Irã diz que caça F-16 dos EUA foi abatido por fogo amigo em Ormuz",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "Vou matar o criminoso e ressuscitar o homem, diz Cleitinho sobre segurança",
    "f": 2,
    "u": false
   }
