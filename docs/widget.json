@@ -1,79 +1,79 @@
 {
- "edicao": "05/12",
+ "edicao": "06/12",
  "total": 15,
  "itens": [
   {
-   "t": "Prefeitura de SP afasta fiscais de contratos da decoração de Natal",
+   "t": "STF forma maioria para validar Lei da Dosimetria e abre caminho para reduzir pena de Bolsonaro",
+   "f": 6,
+   "u": true
+  },
+  {
+   "t": "Lula diz estar livre de câncer de pele após retirar 5 manchas",
    "f": 6,
    "u": false
   },
   {
-   "t": "Bolsonaro deve deixar hospital neste sábado, diz Michelle",
-   "f": 4,
-   "u": false
-  },
-  {
-   "t": "EUA autorizam fuzilamento de autor de massacre em base militar",
-   "f": 4,
-   "u": true
-  },
-  {
-   "t": "Planalto anuncia Roger Waters na posse de Lula",
-   "f": 4,
-   "u": false
-  },
-  {
-   "t": "Comboio de María Corina Machado é atacado com pedras e garrafas na Venezuela",
+   "t": "Lula diz que conversará com partidos aliados nesta semana para formar governo",
    "f": 3,
    "u": false
   },
   {
-   "t": "Definição de nova pena a Bolsonaro dependerá do STF após julgamento da Lei da Dosimetria",
+   "t": "Lula chama de ‘asneira’ fala de Macron sobre carne brasileira e critica ‘lambe-botas’ dos EUA no Mercosul",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "Gilmar propõe nova regra no STF que abre caminho para levar caso Master ao plenário",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "Israel mata chefe militar do Hamas em Gaza",
    "f": 3,
    "u": true
   },
   {
-   "t": "Atriz Aline Fanju revela diagnóstico de câncer e fala sobre o tratamento",
+   "t": "EUA executam por fuzilamento o autor de massacre contra soldados",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "Fuvest 2027: veja quais são os temas de redação da 2ª fase do vestibular",
    "f": 2,
    "u": false
   },
   {
-   "t": "Google e Mozilla vão abandonar padrão criptográfico após alerta de agência",
+   "t": "Shows de MC Poze do Rodo são cancelados em Pernambuco após ameaças atribuídas ao PCC",
    "f": 2,
    "u": false
   },
   {
-   "t": "Arqueólogos descobrem tumbas reais maias intactas na Guatemala",
+   "t": "Houthis assumem autoria do ataque que atingiu a Torre Faisaliah, em Riad",
    "f": 2,
    "u": false
   },
   {
-   "t": "Google divulgou propaganda eleitoral e descumpriu regras do TSE, diz estudo",
+   "t": "Por que não existe uma palavra para 'por favor' nas línguas nórdicas",
    "f": 2,
    "u": false
   },
   {
-   "t": "A nova onda de infecções por HIV na América Latina: 'Pensamos que é uma epidemia do passado e baixamos a guarda'",
+   "t": "PSOL decide se manter na base aliada a Lula no Congresso, após discordâncias em ajuste fiscal",
    "f": 2,
    "u": false
   },
   {
-   "t": "SUS: Mais Médicos Especialistas supera meta e chega a 2.036 contratos",
+   "t": "Ataque a tiros em praça deixa um homem morto e três feridos na Zona Norte de SP",
    "f": 2,
-   "u": false
+   "u": true
   },
   {
-   "t": "Além do 'cérebro de grávida': gestação transforma o cérebro das mulheres por anos após o parto",
+   "t": "Drone atinge arranha-céu em Riade um dia após ameaça dos houthis",
    "f": 2,
-   "u": false
+   "u": true
   },
   {
-   "t": "Irã diz que caça F-16 dos EUA foi abatido por fogo amigo em Ormuz",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "Vou matar o criminoso e ressuscitar o homem, diz Cleitinho sobre segurança",
+   "t": "Diretor da CIA confirma laços de Alice Huang com a inteligência chinesa",
    "f": 2,
    "u": false
   }
