@@ -1,79 +1,79 @@
 {
- "edicao": "09/12",
+ "edicao": "11/12",
  "total": 15,
  "itens": [
   {
-   "t": "Relator de ajuste na Câmara poupa agro de imposto maior, fixa IR de 5% para LCI e LCA e mantém taxação de big techs",
+   "t": "Quem é Gadi Eisenkot, opositor de Netanyahu e novo primeiro-ministro de Israel",
+   "f": 8,
+   "u": true
+  },
+  {
+   "t": "Câmara aprova texto-base da PEC do ajuste fiscal em 1º turno",
+   "f": 7,
+   "u": true
+  },
+  {
+   "t": "Fachin devolve caso Master à relatoria de André Mendonça",
    "f": 6,
    "u": true
   },
   {
-   "t": "Senado aprova alíquota de 10,5% para a CBS da reforma tributária em 2027",
-   "f": 6,
-   "u": false
-  },
-  {
-   "t": "Gilberto Gil recebe da USP título de doutor honoris causa",
+   "t": "Lula tem fé inabalável na democracia, diz Nunes Marques em diplomação",
    "f": 4,
    "u": false
   },
   {
-   "t": "Câmara do Rio aprova em 1ª discussão taxa de até R$ 20 para turistas",
-   "f": 4,
+   "t": "PF vê indícios de crimes de ministros do STF. Câmara aprova taxação de big techs",
+   "f": 3,
    "u": false
   },
   {
-   "t": "PF envia ao STF relatórios do Master rejeitados por Andrei e vê indícios de crimes de Moraes, Toffoli e Kassio",
+   "t": "PEC do ajuste fiscal reduz corte em emendas e libera doações de empresas a campanhas",
    "f": 3,
    "u": true
   },
   {
-   "t": "Relator da PEC do Ajuste Fiscal retoma doações de empresas para campanhas eleitorais",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Relator recua, e comissão aprova diretrizes do Orçamento de 2027 sem blindar emendas contra cortes",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Senado aprova PL de regulação das plataformas de streaming no país",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Comissão da Câmara aprova permissão para que jovens de 16 anos dirijam",
+   "t": "Câmara do Rio aprova taxa de R$ 20 por dia para turistas",
    "f": 3,
    "u": true
   },
   {
-   "t": "Abel Ferreira agradece a Leila por avião e dedica vitória do Palmeiras",
+   "t": "Copa do Brasil 2027: CBF define confrontos da primeira fase",
    "f": 3,
    "u": false
   },
   {
-   "t": "Leia a íntegra do relatório da PF sobre Mendonça e Vorcaro",
+   "t": "Don McLean, autor do hit do pop 'American Pie', morre aos 81 anos",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "Indiretas, articulação e recados: os bastidores da diplomação de Lula",
    "f": 2,
    "u": false
   },
   {
-   "t": "Morre diretor do Sebrae e referência na defesa dos pequenos negócios",
+   "t": "Assista ao Boa Noite Espírito Santo",
    "f": 2,
    "u": false
   },
   {
-   "t": "Klabin reduz previsão de investimentos para 2026",
+   "t": "A menina colombiana que sobreviveu 40 dias na selva com os três irmãos mais novos: 'Nunca contei a eles que nossa mãe tinha morrido'",
    "f": 2,
    "u": false
   },
   {
-   "t": "Decisão do Copom era esperada, mas inflação preocupa, diz Rafaela Vitoria",
+   "t": "Câmara começa a analisar PEC do ajuste fiscal",
    "f": 2,
    "u": false
   },
   {
-   "t": "Relator da PEC do ajuste fiscal reduz corte em emendas de 30% para 10%",
+   "t": "A avaliação do governo Lula em nova pesquisa Ipsos-Ipec",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "Recuo da 6×1 no ajuste: saiba bastidores da pressão contra Camilo Santana",
    "f": 2,
    "u": true
   }
