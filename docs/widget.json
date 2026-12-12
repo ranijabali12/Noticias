@@ -1,81 +1,81 @@
 {
- "edicao": "11/12",
+ "edicao": "12/12",
  "total": 15,
  "itens": [
   {
-   "t": "Quem é Gadi Eisenkot, opositor de Netanyahu e novo primeiro-ministro de Israel",
-   "f": 8,
-   "u": true
-  },
-  {
-   "t": "Câmara aprova texto-base da PEC do ajuste fiscal em 1º turno",
-   "f": 7,
-   "u": true
-  },
-  {
-   "t": "Fachin devolve caso Master à relatoria de André Mendonça",
+   "t": "Congresso promulga PEC do ajuste fiscal do governo Lula",
    "f": 6,
    "u": true
   },
   {
-   "t": "Lula tem fé inabalável na democracia, diz Nunes Marques em diplomação",
+   "t": "Aneel aprova tarifa de energia elétrica com preços diferentes por horário",
    "f": 4,
    "u": false
   },
   {
-   "t": "PF vê indícios de crimes de ministros do STF. Câmara aprova taxação de big techs",
+   "t": "Ex-sócio de Vorcaro, Augusto Lima é internado em Brasília",
    "f": 3,
    "u": false
   },
   {
-   "t": "PEC do ajuste fiscal reduz corte em emendas e libera doações de empresas a campanhas",
-   "f": 3,
+   "t": "Presidente da Nicarágua está internado em estado grave, diz jornal",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "Buscas por 15 tripulantes de barco desaparecido continuam no RS",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "Flávio e Eduardo pedem a Valdemar comando de fundação do PL",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "Partido islâmico Ra’am garante formação do novo governo de Israel",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "DF e mais 3 Estados entram em alerta por alta em casos de covid",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "Fachin diz zelar pela imagem do STF e não deixar “nada debaixo do tapete”",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "Veja fotos da promulgação do pacote fiscal de Lula no Congresso",
+   "f": 2,
    "u": true
   },
   {
-   "t": "Câmara do Rio aprova taxa de R$ 20 por dia para turistas",
-   "f": 3,
-   "u": true
-  },
-  {
-   "t": "Copa do Brasil 2027: CBF define confrontos da primeira fase",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Don McLean, autor do hit do pop 'American Pie', morre aos 81 anos",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Indiretas, articulação e recados: os bastidores da diplomação de Lula",
+   "t": "Produtor é condenado a 44 anos de prisão pela morte do ator Jeff Machado",
    "f": 2,
    "u": false
   },
   {
-   "t": "Assista ao Boa Noite Espírito Santo",
+   "t": "O que o governo brasileiro espera de Israel após queda de Netanyahu",
    "f": 2,
    "u": false
   },
   {
-   "t": "A menina colombiana que sobreviveu 40 dias na selva com os três irmãos mais novos: 'Nunca contei a eles que nossa mãe tinha morrido'",
+   "t": "Operação militar dos EUA contra Cuba pode ocorrer antes do Ano Novo, diz revista",
    "f": 2,
    "u": false
   },
   {
-   "t": "Câmara começa a analisar PEC do ajuste fiscal",
+   "t": "Brasileiro vence Prêmio Oceanos 2026 na categoria poesia",
    "f": 2,
    "u": false
   },
   {
-   "t": "A avaliação do governo Lula em nova pesquisa Ipsos-Ipec",
+   "t": "Ludmilla é confirmada como a voz oficial da música da Copa Feminina",
    "f": 2,
    "u": false
-  },
-  {
-   "t": "Recuo da 6×1 no ajuste: saiba bastidores da pressão contra Camilo Santana",
-   "f": 2,
-   "u": true
   }
  ]
 }
