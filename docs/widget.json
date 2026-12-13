@@ -3,77 +3,77 @@
  "total": 15,
  "itens": [
   {
-   "t": "Congresso promulga PEC do ajuste fiscal do governo Lula",
-   "f": 6,
-   "u": true
+   "t": "Primeiro-ministro da Bélgica renuncia ao cargo",
+   "f": 5,
+   "u": false
   },
   {
-   "t": "Aneel aprova tarifa de energia elétrica com preços diferentes por horário",
+   "t": "Trump sanciona projeto que evita paralisação do governo dos EUA",
+   "f": 5,
+   "u": false
+  },
+  {
+   "t": "Marcelo Teixeira é reeleito presidente do Santos",
    "f": 4,
    "u": false
   },
   {
-   "t": "Ex-sócio de Vorcaro, Augusto Lima é internado em Brasília",
+   "t": "Justiça mantém demissão de grávida que usou ChatGPT em atestado",
    "f": 3,
    "u": false
   },
   {
-   "t": "Presidente da Nicarágua está internado em estado grave, diz jornal",
+   "t": "Michelle rebate Flávio Bolsonaro após críticas sobre disputa pelo Senado: ‘Minha aliança é com meu marido’",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "VÍDEO: turista do Rio é esfaqueado por morador de rua na Augusta, em SP",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "Houthis reivindicam ataques a alvos na Arábia Saudita",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "Cleitinho anuncia corte de patrocínio de R$ 15 milhões para carnaval de Belo Horizonte",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "Roberto Melo é eleito presidente do Internacional para o próximo triênio",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "Palmeiras perde para o Mamelodi nos pênaltis e dá adeus ao sonho mundial",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "Por que Trump excluiu a África do Sul da cúpula do G20",
    "f": 2,
    "u": false
   },
   {
-   "t": "Buscas por 15 tripulantes de barco desaparecido continuam no RS",
+   "t": "Ajuste fiscal: OAB questiona no STF novas regras para precatórios e ações previdenciárias",
    "f": 2,
    "u": false
   },
   {
-   "t": "Flávio e Eduardo pedem a Valdemar comando de fundação do PL",
+   "t": "Brasil tem mais de 20 milhões de superendividados",
    "f": 2,
    "u": false
   },
   {
-   "t": "Partido islâmico Ra’am garante formação do novo governo de Israel",
+   "t": "PRF é atropelado por homem bêbado durante ação contra embriaguez ao volante",
    "f": 2,
    "u": false
   },
   {
-   "t": "DF e mais 3 Estados entram em alerta por alta em casos de covid",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "Fachin diz zelar pela imagem do STF e não deixar “nada debaixo do tapete”",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "Veja fotos da promulgação do pacote fiscal de Lula no Congresso",
-   "f": 2,
-   "u": true
-  },
-  {
-   "t": "Produtor é condenado a 44 anos de prisão pela morte do ator Jeff Machado",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "O que o governo brasileiro espera de Israel após queda de Netanyahu",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "Operação militar dos EUA contra Cuba pode ocorrer antes do Ano Novo, diz revista",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "Brasileiro vence Prêmio Oceanos 2026 na categoria poesia",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "Ludmilla é confirmada como a voz oficial da música da Copa Feminina",
+   "t": "Michelle rebate cobrança de Flávio por apoio a Marinho e diz estar cuidando do marido",
    "f": 2,
    "u": false
   }
