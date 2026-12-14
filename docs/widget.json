@@ -1,79 +1,79 @@
 {
- "edicao": "12/12",
+ "edicao": "13/12",
  "total": 15,
  "itens": [
   {
-   "t": "Primeiro-ministro da Bélgica renuncia ao cargo",
-   "f": 5,
-   "u": false
+   "t": "Lula chega aos EUA para cúpula do G20",
+   "f": 7,
+   "u": true
   },
   {
-   "t": "Trump sanciona projeto que evita paralisação do governo dos EUA",
-   "f": 5,
-   "u": false
+   "t": "Dino antecipa voto para manter início da jornada 5×2 em 16 de dezembro",
+   "f": 6,
+   "u": true
   },
   {
-   "t": "Marcelo Teixeira é reeleito presidente do Santos",
+   "t": "Trump diz que EUA 'ainda não pensam' sobre ação militar contra Cuba",
    "f": 4,
    "u": false
   },
   {
-   "t": "Justiça mantém demissão de grávida que usou ChatGPT em atestado",
+   "t": "Buscas por 15 pescadores desaparecidos após naufrágio no RS continuam",
+   "f": 4,
+   "u": false
+  },
+  {
+   "t": "ICE usa Papai Noel de IA para pressionar imigrantes",
+   "f": 4,
+   "u": false
+  },
+  {
+   "t": "Funcionários chineses sobem em telhado da BYD para cobrar salários",
    "f": 3,
    "u": false
   },
   {
-   "t": "Michelle rebate Flávio Bolsonaro após críticas sobre disputa pelo Senado: ‘Minha aliança é com meu marido’",
+   "t": "‘Tragédia humana’, diz novo chanceler de Israel sobre situação dos palestinos de Gaza",
    "f": 3,
    "u": false
   },
   {
-   "t": "VÍDEO: turista do Rio é esfaqueado por morador de rua na Augusta, em SP",
+   "t": "Papa Leão XIV anuncia primeira nomeação de cardeais de seu pontificado",
    "f": 3,
    "u": false
   },
   {
-   "t": "Houthis reivindicam ataques a alvos na Arábia Saudita",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Cleitinho anuncia corte de patrocínio de R$ 15 milhões para carnaval de Belo Horizonte",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Roberto Melo é eleito presidente do Internacional para o próximo triênio",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Palmeiras perde para o Mamelodi nos pênaltis e dá adeus ao sonho mundial",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Por que Trump excluiu a África do Sul da cúpula do G20",
+   "t": "União Europeia sinaliza reaproximação com novo premiê de Israel",
    "f": 2,
    "u": false
   },
   {
-   "t": "Ajuste fiscal: OAB questiona no STF novas regras para precatórios e ações previdenciárias",
+   "t": "Ex-premiê do Canadá Paul Martin morre aos 88 anos",
    "f": 2,
    "u": false
   },
   {
-   "t": "Brasil tem mais de 20 milhões de superendividados",
+   "t": "RJ registra 3ª morte por mpox; nova vítima era de Magé",
+   "f": 2,
+   "u": true
+  },
+  {
+   "t": "Terremoto deixa 14 mortos na China, diz agência",
+   "f": 2,
+   "u": true
+  },
+  {
+   "t": "Enfraquecido, Trump abre cúpula do G20 em busca de holofotes",
    "f": 2,
    "u": false
   },
   {
-   "t": "PRF é atropelado por homem bêbado durante ação contra embriaguez ao volante",
+   "t": "Juíza bloqueia indefinidamente plano de Trump para novo campo de golfe",
    "f": 2,
    "u": false
   },
   {
-   "t": "Michelle rebate cobrança de Flávio por apoio a Marinho e diz estar cuidando do marido",
+   "t": "Sobreviventes de naufrágio no RS fazem fisioterapia em hospital",
    "f": 2,
    "u": false
   }
