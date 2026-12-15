@@ -1,81 +1,81 @@
 {
- "edicao": "13/12",
+ "edicao": "15/12",
  "total": 15,
  "itens": [
   {
-   "t": "Lula chega aos EUA para cúpula do G20",
-   "f": 7,
-   "u": true
-  },
-  {
-   "t": "Dino antecipa voto para manter início da jornada 5×2 em 16 de dezembro",
+   "t": "Lula decreta luto oficial de 3 dias pela morte do cacique Raoni",
    "f": 6,
+   "u": false
+  },
+  {
+   "t": "Colômbia rompe relações diplomáticas com Cuba e Nicarágua",
+   "f": 5,
+   "u": false
+  },
+  {
+   "t": "Após Durigan descartar compra do BRB, Celina Leão promete solução definitiva ’em poucos dias’",
+   "f": 5,
+   "u": false
+  },
+  {
+   "t": "Regime da Venezuela anuncia anistia a cerca de 1.200 pessoas, incluindo ao menos 300 presos políticos",
+   "f": 4,
    "u": true
   },
   {
-   "t": "Trump diz que EUA 'ainda não pensam' sobre ação militar contra Cuba",
-   "f": 4,
-   "u": false
-  },
-  {
-   "t": "Buscas por 15 pescadores desaparecidos após naufrágio no RS continuam",
-   "f": 4,
-   "u": false
-  },
-  {
-   "t": "ICE usa Papai Noel de IA para pressionar imigrantes",
-   "f": 4,
-   "u": false
-  },
-  {
-   "t": "Funcionários chineses sobem em telhado da BYD para cobrar salários",
+   "t": "Fui infectado com HIV no hospital quando tinha 7 anos e agora me restam poucas semanas de vida",
    "f": 3,
    "u": false
   },
   {
-   "t": "‘Tragédia humana’, diz novo chanceler de Israel sobre situação dos palestinos de Gaza",
+   "t": "Líderes cobram Putin no G20 pelo fim da guerra na Ucrânia",
    "f": 3,
    "u": false
   },
   {
-   "t": "Papa Leão XIV anuncia primeira nomeação de cardeais de seu pontificado",
+   "t": "Gilmar Mendes critica ministros e veta delegados da PF em gabinetes do STF",
    "f": 3,
    "u": false
   },
   {
-   "t": "União Europeia sinaliza reaproximação com novo premiê de Israel",
+   "t": "Linha 9-esmeralda, em SP, tem nova falha e circulação interrompida nesta segunda-feira (14)",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "STF retira de pauta julgamento de ação contra Marcel van Hattem",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "Imprensa internacional destaca legado de Raoni na defesa da Amazônia",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "Trump quer acordo para exportar petróleo bruto à China",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "Relembre Cacique Raoni em imagens do Poder360",
    "f": 2,
    "u": false
   },
   {
-   "t": "Ex-premiê do Canadá Paul Martin morre aos 88 anos",
+   "t": "Não tenha(o) medo da morte",
    "f": 2,
    "u": false
   },
   {
-   "t": "RJ registra 3ª morte por mpox; nova vítima era de Magé",
+   "t": "Coreia do Norte revisará planos nucleares e aponta Japão como alvo",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "SP confirma 1ª morte por Mpox do ano; estado registra 897 casos",
    "f": 2,
    "u": true
-  },
-  {
-   "t": "Terremoto deixa 14 mortos na China, diz agência",
-   "f": 2,
-   "u": true
-  },
-  {
-   "t": "Enfraquecido, Trump abre cúpula do G20 em busca de holofotes",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "Juíza bloqueia indefinidamente plano de Trump para novo campo de golfe",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "Sobreviventes de naufrágio no RS fazem fisioterapia em hospital",
-   "f": 2,
-   "u": false
   }
  ]
 }
