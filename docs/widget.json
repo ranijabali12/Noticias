@@ -3,77 +3,77 @@
  "total": 15,
  "itens": [
   {
-   "t": "Lula critica G20 e Brasil não assina declaração final da cúpula",
-   "f": 5,
+   "t": "Mpox: São Paulo confirma segunda morte da doença em 2026; estado tem 932 casos",
+   "f": 6,
+   "u": true
+  },
+  {
+   "t": "Sem acordo, Câmara deixa maioridade penal e projeto da misoginia para 2027",
+   "f": 6,
+   "u": true
+  },
+  {
+   "t": "Mendonça pede vista em julgamento de decisão de Fux sobre diplomação de Dallagnol",
+   "f": 4,
    "u": false
   },
   {
-   "t": "STF mantém Lei da Dosimetria, que pode reduzir pena de Bolsonaro",
+   "t": "Defesa Civil emite alerta extremo de chuva para a Grande São Paulo",
+   "f": 4,
+   "u": false
+  },
+  {
+   "t": "Marinho: Escala 5×2 pode afetar vale-refeição, mas seria “mesquinharia”",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "Dino suspende diplomação de Deltan Dallagnol",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "STF valida Lei da Dosimetria e abre caminho para reduzir pena de Bolsonaro",
    "f": 3,
    "u": true
   },
   {
-   "t": "Lula sobre ignorar Trump no G20: ‘Não vi quando ele chegou’",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Lula nega ter ignorado Trump e diz que EUA viraram “receptores de milicianos”",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Previsão do tempo hoje para Congonhas (MG): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
-   "f": 2,
-   "u": true
-  },
-  {
-   "t": "Cuba anuncia indulto a 709 presos por causa do Natal",
+   "t": "Toffoli nega adiamento da reforma tributária e mantém início para 2027",
    "f": 2,
    "u": false
   },
   {
-   "t": "Senado aprova marco legal das infraestruturas do mercado financeiro",
+   "t": "Forte chuva causa alagamentos em Barra Mansa",
    "f": 2,
    "u": false
   },
   {
-   "t": "Escala 6×1 acaba nesta quarta-feira. Veja o que muda nos salários, folgas e horas extras",
+   "t": "CBF manifesta apoio à reeleição de Gianni Infantino na Fifa",
    "f": 2,
    "u": false
   },
   {
-   "t": "Família Batista retoma comando da JBS com Wesley filho como CEO global",
+   "t": "A história do casal que encontrou seu bebê no metrô e inspirou curta que pode representar o Brasil no Oscar 2027",
    "f": 2,
    "u": false
   },
   {
-   "t": "AfD anuncia escritório para \"remigração\" na Saxônia-Anhalt",
+   "t": "Câmara rejeita urgência para facilitar aumento do Fundo Partidário",
    "f": 2,
    "u": false
   },
   {
-   "t": "Tarcísio rejeita possível entrada do Republicanos no governo Lula: “absolutamente contra”",
+   "t": "FDA aprova exame de sangue capaz de detectar cerca de 100 tipos de câncer",
    "f": 2,
    "u": false
   },
   {
-   "t": "Câmara aprova projeto sobre catadores com R$ 1,5 bilhão em “jabutis”",
+   "t": "Corpo do cacique Raoni é enterrado após 2 dias de velório em MT",
    "f": 2,
    "u": false
   },
   {
-   "t": "Senado aprova projeto para punir bancos que restringirem serviços a políticos e parentes",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "Toffoli diz que STF é a Corte que mais trabalha no mundo e rebate críticas",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "'Vingadores: Doutor Destino' é o pior filme de todos do universo Marvel",
+   "t": "Cade aprova compra da Medley pela EMS com restrições",
    "f": 2,
    "u": false
   }
