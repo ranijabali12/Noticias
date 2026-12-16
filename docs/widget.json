@@ -1,81 +1,81 @@
 {
- "edicao": "15/12",
+ "edicao": "16/12",
  "total": 15,
  "itens": [
   {
-   "t": "Lula decreta luto oficial de 3 dias pela morte do cacique Raoni",
-   "f": 6,
-   "u": false
-  },
-  {
-   "t": "Colômbia rompe relações diplomáticas com Cuba e Nicarágua",
+   "t": "Lula critica G20 e Brasil não assina declaração final da cúpula",
    "f": 5,
    "u": false
   },
   {
-   "t": "Após Durigan descartar compra do BRB, Celina Leão promete solução definitiva ’em poucos dias’",
-   "f": 5,
-   "u": false
-  },
-  {
-   "t": "Regime da Venezuela anuncia anistia a cerca de 1.200 pessoas, incluindo ao menos 300 presos políticos",
-   "f": 4,
+   "t": "STF mantém Lei da Dosimetria, que pode reduzir pena de Bolsonaro",
+   "f": 3,
    "u": true
   },
   {
-   "t": "Fui infectado com HIV no hospital quando tinha 7 anos e agora me restam poucas semanas de vida",
+   "t": "Lula sobre ignorar Trump no G20: ‘Não vi quando ele chegou’",
    "f": 3,
    "u": false
   },
   {
-   "t": "Líderes cobram Putin no G20 pelo fim da guerra na Ucrânia",
+   "t": "Lula nega ter ignorado Trump e diz que EUA viraram “receptores de milicianos”",
    "f": 3,
    "u": false
   },
   {
-   "t": "Gilmar Mendes critica ministros e veta delegados da PF em gabinetes do STF",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Linha 9-esmeralda, em SP, tem nova falha e circulação interrompida nesta segunda-feira (14)",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "STF retira de pauta julgamento de ação contra Marcel van Hattem",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Imprensa internacional destaca legado de Raoni na defesa da Amazônia",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Trump quer acordo para exportar petróleo bruto à China",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Relembre Cacique Raoni em imagens do Poder360",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "Não tenha(o) medo da morte",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "Coreia do Norte revisará planos nucleares e aponta Japão como alvo",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "SP confirma 1ª morte por Mpox do ano; estado registra 897 casos",
+   "t": "Previsão do tempo hoje para Congonhas (MG): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
    "f": 2,
    "u": true
+  },
+  {
+   "t": "Cuba anuncia indulto a 709 presos por causa do Natal",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "Senado aprova marco legal das infraestruturas do mercado financeiro",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "Escala 6×1 acaba nesta quarta-feira. Veja o que muda nos salários, folgas e horas extras",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "Família Batista retoma comando da JBS com Wesley filho como CEO global",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "AfD anuncia escritório para \"remigração\" na Saxônia-Anhalt",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "Tarcísio rejeita possível entrada do Republicanos no governo Lula: “absolutamente contra”",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "Câmara aprova projeto sobre catadores com R$ 1,5 bilhão em “jabutis”",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "Senado aprova projeto para punir bancos que restringirem serviços a políticos e parentes",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "Toffoli diz que STF é a Corte que mais trabalha no mundo e rebate críticas",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "'Vingadores: Doutor Destino' é o pior filme de todos do universo Marvel",
+   "f": 2,
+   "u": false
   }
  ]
 }
