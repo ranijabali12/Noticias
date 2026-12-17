@@ -1,79 +1,79 @@
 {
- "edicao": "16/12",
+ "edicao": "17/12",
  "total": 15,
  "itens": [
   {
-   "t": "Mpox: São Paulo confirma segunda morte da doença em 2026; estado tem 932 casos",
+   "t": "TSE forma maioria contra candidatura de Deltan Dallagnol, mas pedido de vista suspende julgamento",
    "f": 6,
    "u": true
   },
   {
-   "t": "Sem acordo, Câmara deixa maioridade penal e projeto da misoginia para 2027",
+   "t": "Quem é Márcio Elias Rosa, escolhido por Lula para o Ministério da Defesa",
    "f": 6,
-   "u": true
-  },
-  {
-   "t": "Mendonça pede vista em julgamento de decisão de Fux sobre diplomação de Dallagnol",
-   "f": 4,
    "u": false
   },
   {
-   "t": "Defesa Civil emite alerta extremo de chuva para a Grande São Paulo",
-   "f": 4,
-   "u": false
-  },
-  {
-   "t": "Marinho: Escala 5×2 pode afetar vale-refeição, mas seria “mesquinharia”",
+   "t": "Durigan: Ampliação de teto do Simples pode ter impacto de R$ 100 bi ao ano",
    "f": 3,
    "u": false
   },
   {
-   "t": "Dino suspende diplomação de Deltan Dallagnol",
+   "t": "UE acusa TikTok de design “viciante” e aplica multa de 1,9 bilhão de euros",
    "f": 3,
    "u": false
   },
   {
-   "t": "STF valida Lei da Dosimetria e abre caminho para reduzir pena de Bolsonaro",
+   "t": "Lula anuncia permanência de Padilha no Ministério da Saúde",
    "f": 3,
    "u": true
   },
   {
-   "t": "Toffoli nega adiamento da reforma tributária e mantém início para 2027",
+   "t": "BC reduz de 1,4% para 0,7% previsão de crescimento do PIB em 2027",
+   "f": 3,
+   "u": true
+  },
+  {
+   "t": "TSE dá aval à federação partidária entre PSB e PDT",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "Fachin determina que PGR se manifeste sobre rito para abertura de investigação sobre ministros",
+   "f": 3,
+   "u": true
+  },
+  {
+   "t": "Câmara dos EUA vota para derrubar veto de Trump à lei sobre arquivos de Epstein",
    "f": 2,
    "u": false
   },
   {
-   "t": "Forte chuva causa alagamentos em Barra Mansa",
+   "t": "Com SP alagada, vereadores aprovam volta da gravata obrigatória no plenário",
    "f": 2,
    "u": false
   },
   {
-   "t": "CBF manifesta apoio à reeleição de Gianni Infantino na Fifa",
+   "t": "Lula confirma Alexandre Padilha como ministro da Saúde no próximo mandato",
    "f": 2,
    "u": false
   },
   {
-   "t": "A história do casal que encontrou seu bebê no metrô e inspirou curta que pode representar o Brasil no Oscar 2027",
+   "t": "Sarney volta a ser internado com insuficiência cardíaca e pneumonia",
    "f": 2,
    "u": false
   },
   {
-   "t": "Câmara rejeita urgência para facilitar aumento do Fundo Partidário",
+   "t": "PT propõe taxar alta renda em até 20% para ampliar o Simples Nacional",
    "f": 2,
    "u": false
   },
   {
-   "t": "FDA aprova exame de sangue capaz de detectar cerca de 100 tipos de câncer",
+   "t": "Subsídio a combustíveis custará cerca de R$ 60 bilhões, diz Durigan",
    "f": 2,
-   "u": false
+   "u": true
   },
   {
-   "t": "Corpo do cacique Raoni é enterrado após 2 dias de velório em MT",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "Cade aprova compra da Medley pela EMS com restrições",
+   "t": "Após Deltan, Dino suspende diplomação de outro eleito pelo Novo no Maranhão",
    "f": 2,
    "u": false
   }
