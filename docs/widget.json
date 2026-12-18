@@ -1,79 +1,79 @@
 {
- "edicao": "17/12",
+ "edicao": "18/12",
  "total": 15,
  "itens": [
   {
-   "t": "TSE forma maioria contra candidatura de Deltan Dallagnol, mas pedido de vista suspende julgamento",
-   "f": 6,
+   "t": "Congresso dos EUA aprova lei que barra carros chineses até 2042",
+   "f": 4,
+   "u": false
+  },
+  {
+   "t": "IBGE: 6,7 milhões de mulheres sofreram violência sexual antes dos 13 anos",
+   "f": 4,
+   "u": false
+  },
+  {
+   "t": "Fachin pede fim de guerra de decisões sobre Deltan e cobra conclusão de julgamento no TSE",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "Satélites indicam mais duas manchas de óleo no litoral do Nordeste",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "Mais Médicos abre 800 vagas em 588 cidades; bolsa é R$ 14,1 mil",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "Japão aprova maior expansão militar desde a Segunda Guerra Mundial",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "Brasil encomenda mais 16 caças Gripen por R$ 12,2 bilhões",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "Cármen apresenta Código de Ética e Fachin dá prazo de 90 dias para análise",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "Arrecadação federal bate recorde de R$ 253,9 bilhões em novembro",
+   "f": 3,
    "u": true
   },
   {
-   "t": "Quem é Márcio Elias Rosa, escolhido por Lula para o Ministério da Defesa",
-   "f": 6,
-   "u": false
-  },
-  {
-   "t": "Durigan: Ampliação de teto do Simples pode ter impacto de R$ 100 bi ao ano",
+   "t": "Ucrânia ataca ponte da Crimeia antes de trégua com a Rússia",
    "f": 3,
    "u": false
   },
   {
-   "t": "UE acusa TikTok de design “viciante” e aplica multa de 1,9 bilhão de euros",
+   "t": "PF prende empresário apontado como intermediário de propina de Vorcaro para Ibaneis",
    "f": 3,
    "u": false
   },
   {
-   "t": "Lula anuncia permanência de Padilha no Ministério da Saúde",
+   "t": "Brasil registra déficit em conta corrente de US$ 4,4 bi em novembro, diz BC",
    "f": 3,
-   "u": true
+   "u": false
   },
   {
-   "t": "BC reduz de 1,4% para 0,7% previsão de crescimento do PIB em 2027",
+   "t": "Congresso dos EUA derruba veto de Trump à abertura de arquivos Epstein",
    "f": 3,
    "u": true
   },
   {
-   "t": "TSE dá aval à federação partidária entre PSB e PDT",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Fachin determina que PGR se manifeste sobre rito para abertura de investigação sobre ministros",
-   "f": 3,
-   "u": true
-  },
-  {
-   "t": "Câmara dos EUA vota para derrubar veto de Trump à lei sobre arquivos de Epstein",
+   "t": "PGR diz ao STF que não se opõe a acordo entre União e DF sobre BRB",
    "f": 2,
    "u": false
   },
   {
-   "t": "Com SP alagada, vereadores aprovam volta da gravata obrigatória no plenário",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "Lula confirma Alexandre Padilha como ministro da Saúde no próximo mandato",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "Sarney volta a ser internado com insuficiência cardíaca e pneumonia",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "PT propõe taxar alta renda em até 20% para ampliar o Simples Nacional",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "Subsídio a combustíveis custará cerca de R$ 60 bilhões, diz Durigan",
-   "f": 2,
-   "u": true
-  },
-  {
-   "t": "Após Deltan, Dino suspende diplomação de outro eleito pelo Novo no Maranhão",
+   "t": "Mendonça determina bloqueio de bens de Ibaneis e Antônio Rueda",
    "f": 2,
    "u": false
   }
