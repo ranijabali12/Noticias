@@ -1,79 +1,79 @@
 {
- "edicao": "18/12",
+ "edicao": "19/12",
  "total": 15,
  "itens": [
   {
-   "t": "Congresso dos EUA aprova lei que barra carros chineses até 2042",
+   "t": "TRE-PR diz só ter sido notificado sobre Dallagnol após início da diplomação",
+   "f": 5,
+   "u": false
+  },
+  {
+   "t": "França mobiliza 70 mil policiais para conter protestos contra o custo de vida",
    "f": 4,
    "u": false
   },
   {
-   "t": "IBGE: 6,7 milhões de mulheres sofreram violência sexual antes dos 13 anos",
-   "f": 4,
-   "u": false
-  },
-  {
-   "t": "Fachin pede fim de guerra de decisões sobre Deltan e cobra conclusão de julgamento no TSE",
+   "t": "Bolsonaro pede a Moares para receber família de Michelle e Jair Renan na ceia de Natal",
    "f": 3,
    "u": false
   },
   {
-   "t": "Satélites indicam mais duas manchas de óleo no litoral do Nordeste",
+   "t": "Luigi Mangione é condenado a 35 anos de prisão nos EUA",
    "f": 3,
    "u": false
   },
   {
-   "t": "Mais Médicos abre 800 vagas em 588 cidades; bolsa é R$ 14,1 mil",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Japão aprova maior expansão militar desde a Segunda Guerra Mundial",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Brasil encomenda mais 16 caças Gripen por R$ 12,2 bilhões",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Cármen apresenta Código de Ética e Fachin dá prazo de 90 dias para análise",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Arrecadação federal bate recorde de R$ 253,9 bilhões em novembro",
-   "f": 3,
-   "u": true
-  },
-  {
-   "t": "Ucrânia ataca ponte da Crimeia antes de trégua com a Rússia",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "PF prende empresário apontado como intermediário de propina de Vorcaro para Ibaneis",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Brasil registra déficit em conta corrente de US$ 4,4 bi em novembro, diz BC",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Congresso dos EUA derruba veto de Trump à abertura de arquivos Epstein",
-   "f": 3,
-   "u": true
-  },
-  {
-   "t": "PGR diz ao STF que não se opõe a acordo entre União e DF sobre BRB",
+   "t": "PoderData: 66% apoiam corte de gastos para equilibrar contas públicas; 22% são contra",
    "f": 2,
    "u": false
   },
   {
-   "t": "Mendonça determina bloqueio de bens de Ibaneis e Antônio Rueda",
+   "t": "China cancela pré-estreia de 'Duna: Parte Três' após figurinista citar Dalai Lama",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "Mourinho descarta saída de Endrick do Real Madrid",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "Moraes reduz penas de mais 40 condenados pelo 8 de Janeiro",
+   "f": 2,
+   "u": true
+  },
+  {
+   "t": "Acidente entre carro e caminhonete deixa um morto e pelo menos três feridos em Nossa Senhora da Glória",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "Morre cantora Fabi Oliveira, ex-participante do The Voice, aos 48 anos",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "Arrecadação bate recorde em novembro e chega a R$ 253,9 bilhões",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "França explicita em lei que sexo não é obrigação conjugal",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "STF condena Tagliaferro, ex-assessor de Moraes, a 11 anos de prisão",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "Ataque mata família em Gaza; Israel diz ter 'atingido terrorista do Hamas'",
+   "f": 2,
+   "u": true
+  },
+  {
+   "t": "Cuba acusa EUA de “aferrados a gerar sofrimento” após novas sanções",
    "f": 2,
    "u": false
   }
