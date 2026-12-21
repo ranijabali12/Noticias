@@ -1,79 +1,79 @@
 {
- "edicao": "20/12",
+ "edicao": "21/12",
  "total": 15,
  "itens": [
   {
-   "t": "Irã proíbe venda de GTA 6 por violência e nudez",
+   "t": "Toffoli homologa acordo que adia em 2 meses a reforma tributária",
    "f": 5,
-   "u": false
-  },
-  {
-   "t": "Lula confirma Esther Dweck na Gestão, Luiz Marinho no Trabalho, Margareth Menezes na Cultura e Audo Faleiro no Itamaraty",
-   "f": 4,
-   "u": false
-  },
-  {
-   "t": "“Não preciso levantar para ninguém, ali somos um bando de iguais”, diz Lula sobre ignorar chegada de Trump no G20",
-   "f": 4,
-   "u": false
-  },
-  {
-   "t": "Netanyahu volta a defender queda de Eisenkot e protestos terminam em violência em Tel Aviv",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Lula: lamento que empresários tenham tentado usar STF para atrapalhar fim da 6×1",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Morre Milton Perácio, fundador da Acadêmicos do Grande Rio, aos 77 anos",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Jordânia executa 9 condenados, incluindo autores de ataque a funeral em igreja",
-   "f": 3,
    "u": true
   },
   {
-   "t": "Lucas Pinheiro Braathen alcança sexta vitória na Copa do Mundo de esqui alpino",
+   "t": "Moraes reduz penas de mais 27 condenados por atos golpistas",
+   "f": 4,
+   "u": true
+  },
+  {
+   "t": "Gilmar vota para impedir ministros do STF de derrubar decisões de colegas",
+   "f": 4,
+   "u": false
+  },
+  {
+   "t": "Britânico é condenado a 24 anos de prisão por sedar e estuprar esposa",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "Lula bate o martelo sobre Renan Filho e Jader Filho e garante três ministérios ao MDB",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "Câmara adia votação de marco legal da IA após cisão na base governista e pressão de big techs",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "OpenAI suspende teste após agentes criarem objetivos próprios e mundo virtual para casamento coletivo",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "Greve na Argentina provoca atrasos e cancelamento de voos",
+   "f": 2,
+   "u": true
+  },
+  {
+   "t": "Comer e beber demais nas festas de fim de ano faz tão mal quanto parece?",
    "f": 2,
    "u": false
   },
   {
-   "t": "JD Vance é vaiado em evento conservador em meio à disputa pela sucessão de Trump",
+   "t": "O que a solidão faz com as pessoas",
    "f": 2,
    "u": false
   },
   {
-   "t": "Trump diz que relatório sobre fraude e interferência eleitoral foi entregue e está sob sigilo",
+   "t": "Novo chairman do Bradesco vê 2027 mais desafiador, mas confia em trabalho de Trabuco",
    "f": 2,
    "u": false
   },
   {
-   "t": "A tecnologia que permite ver através das paredes (usando apenas um roteador wi-fi)",
+   "t": "Entenda o que prevê o projeto de lei que regulamenta IAs adiado para 2027",
    "f": 2,
    "u": false
   },
   {
-   "t": "Premiê de Israel promete não ceder após protestos violentos",
+   "t": "Movimento que ocupou supermercados diz que vai acionar o MP",
    "f": 2,
    "u": false
   },
   {
-   "t": "As adolescentes vulneráveis recrutadas pela Rússia para envenenar soldados na Ucrânia",
+   "t": "Eisenkot diz que Irã é tema central com Trump e que “não haverá concessões”",
    "f": 2,
    "u": false
   },
   {
-   "t": "Repórter do SBT tem celular furtado durante entrada ao vivo no Rio de Janeiro",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "Marina Silva não foge à luta",
+   "t": "Após saída conturbada, Yuri Alberto se despede do Corinthians: “Não sairia pelos fundos”",
    "f": 2,
    "u": false
   }
