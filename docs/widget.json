@@ -1,79 +1,79 @@
 {
- "edicao": "21/12",
+ "edicao": "22/12",
  "total": 15,
  "itens": [
   {
-   "t": "Toffoli homologa acordo que adia em 2 meses a reforma tributária",
-   "f": 5,
-   "u": true
+   "t": "Justiça argentina condena 6 profissionais pela morte de Maradona",
+   "f": 8,
+   "u": false
   },
   {
-   "t": "Moraes reduz penas de mais 27 condenados por atos golpistas",
-   "f": 4,
-   "u": true
-  },
-  {
-   "t": "Gilmar vota para impedir ministros do STF de derrubar decisões de colegas",
+   "t": "Marcos Pereira diz que recusou convite para ser ministro de Lula 'por respeito a eleitor de centro-direita'",
    "f": 4,
    "u": false
   },
   {
-   "t": "Britânico é condenado a 24 anos de prisão por sedar e estuprar esposa",
+   "t": "Papa nomeia cardeal Sergio da Rocha como arcebispo de São Paulo",
+   "f": 4,
+   "u": false
+  },
+  {
+   "t": "Os elos entre Flávio Bolsonaro e Willer Tomaz, alvos de operação da PF sobre lavagem de dinheiro",
+   "f": 4,
+   "u": false
+  },
+  {
+   "t": "EUA anunciam mais exercícios militares perto de Cuba",
    "f": 3,
    "u": false
   },
   {
-   "t": "Lula bate o martelo sobre Renan Filho e Jader Filho e garante três ministérios ao MDB",
+   "t": "Mendonça suspende julgamento sobre guerra de liminares após troca de farpas entre Fux e Gilmar",
    "f": 3,
    "u": false
   },
   {
-   "t": "Câmara adia votação de marco legal da IA após cisão na base governista e pressão de big techs",
+   "t": "Supremo da Espanha confirma condenação de Rubiales por beijo em Jenni Hermoso",
    "f": 3,
    "u": false
   },
   {
-   "t": "OpenAI suspende teste após agentes criarem objetivos próprios e mundo virtual para casamento coletivo",
+   "t": "PF faz buscas em operação contra Flávio Bolsonaro e Willer Tomaz",
    "f": 3,
    "u": false
   },
   {
-   "t": "Greve na Argentina provoca atrasos e cancelamento de voos",
-   "f": 2,
-   "u": true
-  },
-  {
-   "t": "Comer e beber demais nas festas de fim de ano faz tão mal quanto parece?",
+   "t": "São Paulo pode ter recorde de temperatura do ano nesta terça-feira (22)",
    "f": 2,
    "u": false
   },
   {
-   "t": "O que a solidão faz com as pessoas",
+   "t": "BCE recomenda manter dinheiro vivo em casa por risco de ciberataques",
    "f": 2,
    "u": false
   },
   {
-   "t": "Novo chairman do Bradesco vê 2027 mais desafiador, mas confia em trabalho de Trabuco",
+   "t": "Os rejeitados da Berghain: por que é tão difícil entrar na boate mais famosa da Alemanha?",
    "f": 2,
    "u": false
   },
   {
-   "t": "Entenda o que prevê o projeto de lei que regulamenta IAs adiado para 2027",
+   "t": "Recesso parlamentar começa nesta quarta-feira",
    "f": 2,
    "u": false
   },
   {
-   "t": "Movimento que ocupou supermercados diz que vai acionar o MP",
+   "t": "Anvisa monitora seis notificações de gravidez durante uso de canetas emagrecedoras",
    "f": 2,
    "u": false
   },
   {
-   "t": "Eisenkot diz que Irã é tema central com Trump e que “não haverá concessões”",
+   "t": "'Por que escolhi passar o Natal sozinha'",
    "f": 2,
    "u": false
   },
   {
-   "t": "Após saída conturbada, Yuri Alberto se despede do Corinthians: “Não sairia pelos fundos”",
+   "t": "Rio entra no nível 4 de calor e tem previsão de temperaturas em torno dos 40°C até sábado",
    "f": 2,
    "u": false
   }
