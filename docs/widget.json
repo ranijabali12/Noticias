@@ -1,79 +1,79 @@
 {
- "edicao": "22/12",
+ "edicao": "23/12",
  "total": 15,
  "itens": [
   {
-   "t": "Justiça argentina condena 6 profissionais pela morte de Maradona",
-   "f": 8,
-   "u": false
+   "t": "Lula anuncia Rui Costa como ministro de Minas e Energia",
+   "f": 7,
+   "u": true
   },
   {
-   "t": "Marcos Pereira diz que recusou convite para ser ministro de Lula 'por respeito a eleitor de centro-direita'",
+   "t": "Ataques com mísseis da Rússia deixam 19 mortos na Ucrânia antes do cessar-fogo de Natal",
    "f": 4,
-   "u": false
+   "u": true
   },
   {
-   "t": "Papa nomeia cardeal Sergio da Rocha como arcebispo de São Paulo",
+   "t": "Morre aos 96 anos Clint Eastwood, ícone do cinema que brilhou como ator e diretor",
    "f": 4,
-   "u": false
+   "u": true
   },
   {
-   "t": "Os elos entre Flávio Bolsonaro e Willer Tomaz, alvos de operação da PF sobre lavagem de dinheiro",
-   "f": 4,
-   "u": false
-  },
-  {
-   "t": "EUA anunciam mais exercícios militares perto de Cuba",
+   "t": "Alvos de operação contra ataques em posse de Lula também planejavam assassinato de ministros do STF, informa Fachin",
    "f": 3,
    "u": false
   },
   {
-   "t": "Mendonça suspende julgamento sobre guerra de liminares após troca de farpas entre Fux e Gilmar",
+   "t": "PF indicia Paulo Guedes em investigação sobre fraude com criptoativos",
    "f": 3,
    "u": false
   },
   {
-   "t": "Supremo da Espanha confirma condenação de Rubiales por beijo em Jenni Hermoso",
+   "t": "Prévia da inflação de dezembro dispara com alimentos, transportes e habitação mais caros",
    "f": 3,
    "u": false
   },
   {
-   "t": "PF faz buscas em operação contra Flávio Bolsonaro e Willer Tomaz",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "São Paulo pode ter recorde de temperatura do ano nesta terça-feira (22)",
+   "t": "Nasce Rio, filho de Sabrina Sato e Nicolas Prattes, em São Paulo",
    "f": 2,
    "u": false
   },
   {
-   "t": "BCE recomenda manter dinheiro vivo em casa por risco de ciberataques",
+   "t": "O que as escolhas de Trabuco mostram sobre a equipe econômica do Lula 4",
    "f": 2,
    "u": false
   },
   {
-   "t": "Os rejeitados da Berghain: por que é tão difícil entrar na boate mais famosa da Alemanha?",
+   "t": "Empresas do Paraná precisam mirar na inovação para ganhar espaço em cadeias globais, diz empresário",
    "f": 2,
    "u": false
   },
   {
-   "t": "Recesso parlamentar começa nesta quarta-feira",
+   "t": "Prefeito do Rio sanciona taxa do turismo na cidade",
    "f": 2,
    "u": false
   },
   {
-   "t": "Anvisa monitora seis notificações de gravidez durante uso de canetas emagrecedoras",
+   "t": "PF indicia Paulo Guedes por crimes contra o sistema financeiro",
    "f": 2,
    "u": false
   },
   {
-   "t": "'Por que escolhi passar o Natal sozinha'",
+   "t": "Polícia Rodoviária Federal inicia Operação Natal nesta quinta-feira",
    "f": 2,
    "u": false
   },
   {
-   "t": "Rio entra no nível 4 de calor e tem previsão de temperaturas em torno dos 40°C até sábado",
+   "t": "Como se preparar psicologicamente para o Natal em família",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "Adeus, Clint Eastwood",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "Datafolha: Brasil está pior após Lula 3 para 39% e melhor para 36%",
    "f": 2,
    "u": false
   }
