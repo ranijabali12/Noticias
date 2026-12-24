@@ -1,79 +1,79 @@
 {
- "edicao": "23/12",
+ "edicao": "24/12",
  "total": 15,
  "itens": [
   {
-   "t": "Lula anuncia Rui Costa como ministro de Minas e Energia",
-   "f": 7,
-   "u": true
+   "t": "Polícia pede prisão preventiva de responsável por obra irregular ao lado de desabamento fatal em Franco da Rocha (SP)",
+   "f": 6,
+   "u": false
   },
   {
-   "t": "Ataques com mísseis da Rússia deixam 19 mortos na Ucrânia antes do cessar-fogo de Natal",
+   "t": "PGR pede que Fachin retome relatoria e supervisão do caso Master no STF",
    "f": 4,
    "u": true
   },
   {
-   "t": "Morre aos 96 anos Clint Eastwood, ícone do cinema que brilhou como ator e diretor",
+   "t": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
+   "f": 4,
+   "u": false
+  },
+  {
+   "t": "Datafolha: Expectativa negativa para o governo Lula 4 é recorde",
    "f": 4,
    "u": true
   },
   {
-   "t": "Alvos de operação contra ataques em posse de Lula também planejavam assassinato de ministros do STF, informa Fachin",
+   "t": "Sobe para 61 o número de mortos em deslizamento causado pelo El Niño no Peru",
    "f": 3,
    "u": false
   },
   {
-   "t": "PF indicia Paulo Guedes em investigação sobre fraude com criptoativos",
+   "t": "Governo divulga novo calendário de pagamento do Bolsa Família; veja datas",
+   "f": 3,
+   "u": true
+  },
+  {
+   "t": "Ucrânia diz que Rússia cometeu mais de 100 violações no cessar-fogo",
    "f": 3,
    "u": false
   },
   {
-   "t": "Prévia da inflação de dezembro dispara com alimentos, transportes e habitação mais caros",
+   "t": "Celebrar o Natal pode custar a vida dos cristãos perseguidos na África",
    "f": 3,
    "u": false
   },
   {
-   "t": "Nasce Rio, filho de Sabrina Sato e Nicolas Prattes, em São Paulo",
+   "t": "China e EUA prorrogam trégua comercial apesar das tensões",
    "f": 2,
    "u": false
   },
   {
-   "t": "O que as escolhas de Trabuco mostram sobre a equipe econômica do Lula 4",
+   "t": "O que pode ter sido a 'estrela de Natal' e o que a ciência diz a respeito",
    "f": 2,
    "u": false
   },
   {
-   "t": "Empresas do Paraná precisam mirar na inovação para ganhar espaço em cadeias globais, diz empresário",
+   "t": "Onda de calor predomina em grande parte do país neste Natal",
    "f": 2,
    "u": false
   },
   {
-   "t": "Prefeito do Rio sanciona taxa do turismo na cidade",
+   "t": "Polícia prende segundo suspeito de envolvimento em morte de prefeito de Rio Bonito (RJ)",
+   "f": 2,
+   "u": true
+  },
+  {
+   "t": "Como são as ceias de Natal pelo Brasil",
    "f": 2,
    "u": false
   },
   {
-   "t": "PF indicia Paulo Guedes por crimes contra o sistema financeiro",
+   "t": "Holanda proíbe venda de óculos inteligentes da Meta",
    "f": 2,
    "u": false
   },
   {
-   "t": "Polícia Rodoviária Federal inicia Operação Natal nesta quinta-feira",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "Como se preparar psicologicamente para o Natal em família",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "Adeus, Clint Eastwood",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "Datafolha: Brasil está pior após Lula 3 para 39% e melhor para 36%",
+   "t": "Cancelamentos e atrasos de voos provocam tumulto no Aeroporto de Guarulhos",
    "f": 2,
    "u": false
   }
