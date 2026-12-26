@@ -1,81 +1,81 @@
 {
- "edicao": "25/12",
+ "edicao": "26/12",
  "total": 15,
  "itens": [
   {
-   "t": "Fachin diz que analisará pedido da PGR para reassumir caso Master",
-   "f": 7,
+   "t": "Lula promete fiscalização de casas de repouso após incêndio que matou 14 em SC",
+   "f": 6,
+   "u": false
+  },
+  {
+   "t": "O que se sabe sobre o incêndio em casa de repouso que deixou 14 mortos em SC",
+   "f": 6,
+   "u": false
+  },
+  {
+   "t": "Navio de guerra dos EUA surge perto de Cuba em meio a tensões",
+   "f": 5,
+   "u": false
+  },
+  {
+   "t": "Em meio ao calor extremo, Justiça dá prazo de 24 horas para Light restabelecer energia no Rio, sob pena de multa diária de R$ 500 mil",
+   "f": 4,
+   "u": false
+  },
+  {
+   "t": "Lula confirma Kassab e Fátima Bezerra como ministros",
+   "f": 3,
    "u": true
   },
   {
-   "t": "Finlândia: objeto voador abatido era \"provavelmente\" míssil russo",
+   "t": "Lula confirma Fátima Bezerra no Ministério da Mulheres",
    "f": 3,
    "u": false
   },
   {
-   "t": "Nigéria: tumulto mata 19 após boato sobre distribuição de comida",
+   "t": "Motorista saca pistola depois de acidente na Rodovia dos Imigrantes, atira após discussão, foge para a mata e ataca policiais",
    "f": 3,
    "u": false
   },
   {
-   "t": "Governo divulga calendário de pagamento do Bolsa Família em 2027; veja datas",
+   "t": "Roupa Nova anuncia aposentadoria após 46 anos de carreira: “Hora de descansar”",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "Fachin dá 5 dias para Mendonça se manifestar sobre pedido de mudança de relatoria do caso Master",
    "f": 3,
    "u": true
   },
   {
-   "t": "Papa Leão XIV faz alerta sobre inteligência artificial no sermão de Natal",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Trump diz que vai sancionar lei que restringe exportação de chips, apesar de reservas e de reação da China",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Trump diz que decidirá nas “próximas duas semanas” sobre ação militar em Cuba",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Papa Leão XIV anuncia mensagem de esperança na Missa de Natal no Vaticano",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Conanda repudia norma que dificulta aborto a vítimas de abuso",
+   "t": "Lula anuncia Kassab no Ministério das Cidades: quem são os nomes que vão compor novo mandato do presidente",
    "f": 2,
    "u": false
   },
   {
-   "t": "Ataques de colonos na Cisjordânia atingem maior nível em 20 anos",
+   "t": "Babuínos majestosos e uma elefanta em luto: as melhores fotos da natureza de 2026",
    "f": 2,
    "u": false
   },
   {
-   "t": "Japão elevará em 50% repasse para tropas dos EUA",
+   "t": "Ataque Houthi deixa sete mortos e fere outros 60 em escola no Iêmen, diz governo",
    "f": 2,
    "u": false
   },
   {
-   "t": "Falta de água e energia afeta moradores do RJ no Natal em meio à onda de calor nível 5",
+   "t": "Mogi-Bertioga registra acidente entre duas motos e lentidão neste sábado",
    "f": 2,
    "u": false
   },
   {
-   "t": "Ataque russo mata dois em meio a acusações de violação de cessar-fogo com Ucrânia",
+   "t": "Como ondas de calor podem afetar o sono e a saúde",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "Lula confirma convite para Kassab comandar Ministério das Cidades",
    "f": 2,
    "u": true
-  },
-  {
-   "t": "Cidade do RS registra 44,3ºC e tem a temperatura mais alta do Brasil na véspera de Natal",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "Advogado preso por tiro que atingiu carro da prefeita de Aracaju é solto",
-   "f": 2,
-   "u": false
   }
  ]
 }
