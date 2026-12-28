@@ -1,79 +1,79 @@
 {
- "edicao": "27/12",
+ "edicao": "28/12",
  "total": 15,
  "itens": [
   {
-   "t": "Inmet emite alerta vermelho para onda de calor em 10 estados e no DF",
-   "f": 6,
+   "t": "Como foi o ataque militar dos EUA contra Cuba",
+   "f": 8,
+   "u": true
+  },
+  {
+   "t": "Cuba pede reunião de emergência da ONU após ataques dos EUA",
+   "f": 7,
    "u": false
   },
   {
-   "t": "Justiça dá 72h para EBC explicar transmissão de show de Roger Waters na posse de Lula",
+   "t": "O que é a 'Doutrina Donroe' e como ela explica o ataque dos EUA a Cuba",
+   "f": 5,
+   "u": false
+  },
+  {
+   "t": "Moraes reduz pena de mais 47 condenados pelo 8 de Janeiro",
+   "f": 4,
+   "u": true
+  },
+  {
+   "t": "São Silvestre antecipa largadas em razão do calor extremo em SP; veja novos horários",
    "f": 4,
    "u": false
   },
   {
-   "t": "Hezbollah confirma morte de comandante em ataque de Israel",
+   "t": "Fachin propõe regra para tentar restringir guerra de liminares entre ministros do STF",
+   "f": 4,
+   "u": false
+  },
+  {
+   "t": "Ataques a Cuba levam democratas a buscar restrições aos poderes de guerra de Trump",
+   "f": 4,
+   "u": false
+  },
+  {
+   "t": "Até 40ºC: Inmet emite novo alerta vermelho de “grande perigo” para onda de calor no Brasil",
    "f": 3,
+   "u": false
+  },
+  {
+   "t": "Filipinas prorrogam restrição à carne suína e libera isenções limitadas",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "Moraes veta visita de Silas Malafaia a Bolsonaro",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "O histórico de intervenções dos EUA na América Latina",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "Trump rejeita alegações de que os ataques a Cuba violaram o direito internacional",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "Moraes nega reduzir pena de Daniel Silveira com base em Lei da Dosimetria",
+   "f": 2,
    "u": true
   },
   {
-   "t": "PF prende advogado investigado por incitar atentado contra Lula",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Fachin espera que STF decida até março se investigará ministros no caso Master",
-   "f": 3,
-   "u": true
-  },
-  {
-   "t": "Fachin nega “acordão” entre Supremo e Congresso",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Satisfação em viver no Brasil é a pior desde 2018, diz Datafolha",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Presidente do Banco Central de Israel renuncia após oito anos no cargo",
+   "t": "Papa Leão XIV ganha cachorro e agora tem um chow chow no Vaticano",
    "f": 2,
    "u": false
   },
   {
-   "t": "Ucrânia anuncia ataque inédito à Rússia usando apenas mísseis próprios",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "Hackers usam IA para invadir mais de 50 instituições de pagamento na China",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "Calor pode potencializar efeitos colaterais de remédios",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "Aeroporto Campo de Marte retoma operação de voos comerciais após 90 anos",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "Duda Santos e Enzo Celulari estão namorando e postam primeira foto",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "Defender Cuba é defender a América Latina",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "Tumulto antes de show deixa 21 mortos por esmagamento em Camarões",
+   "t": "FAA estende restrições de voos dos EUA sobre Cuba até terça-feira (29)",
    "f": 2,
    "u": false
   }
