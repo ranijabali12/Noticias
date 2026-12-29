@@ -1,79 +1,79 @@
 {
- "edicao": "28/12",
+ "edicao": "29/12",
  "total": 15,
  "itens": [
   {
-   "t": "Como foi o ataque militar dos EUA contra Cuba",
-   "f": 8,
+   "t": "Justificativa dos EUA para ataque a Cuba é ficção, diz Brasil na ONU",
+   "f": 11,
    "u": true
   },
   {
-   "t": "Cuba pede reunião de emergência da ONU após ataques dos EUA",
-   "f": 7,
+   "t": "TCDF: Gilmar Mendes pede explicação sobre pagamento de penduricalhos",
+   "f": 4,
    "u": false
   },
   {
-   "t": "O que é a 'Doutrina Donroe' e como ela explica o ataque dos EUA a Cuba",
-   "f": 5,
-   "u": false
-  },
-  {
-   "t": "Moraes reduz pena de mais 47 condenados pelo 8 de Janeiro",
+   "t": "Contas do governo têm déficit de R$ 9 bilhões em novembro, melhor saldo para o mês em dois anos",
    "f": 4,
    "u": true
   },
   {
-   "t": "São Silvestre antecipa largadas em razão do calor extremo em SP; veja novos horários",
+   "t": "Lula acerta troca no comando do Banco do Brasil e convida Rossano Maranhão para presidência",
    "f": 4,
    "u": false
   },
   {
-   "t": "Fachin propõe regra para tentar restringir guerra de liminares entre ministros do STF",
+   "t": "Ataque a Cuba mostra à América Latina que não se pode confiar nos EUA, diz ex-assessor de Obama",
    "f": 4,
    "u": false
   },
   {
-   "t": "Ataques a Cuba levam democratas a buscar restrições aos poderes de guerra de Trump",
-   "f": 4,
-   "u": false
-  },
-  {
-   "t": "Até 40ºC: Inmet emite novo alerta vermelho de “grande perigo” para onda de calor no Brasil",
+   "t": "EUA dizem na ONU que não permitirão que Cuba se transforme nos ‘Houthis do Caribe’",
    "f": 3,
    "u": false
   },
   {
-   "t": "Filipinas prorrogam restrição à carne suína e libera isenções limitadas",
+   "t": "Trump anuncia troca de 1.400 prisioneiros de guerra entre Rússia e Ucrânia",
    "f": 3,
    "u": false
   },
   {
-   "t": "Moraes veta visita de Silas Malafaia a Bolsonaro",
+   "t": "Anvisa manda recolher lote de água da Indaiá após detectar bactéria",
    "f": 3,
    "u": false
   },
   {
-   "t": "O histórico de intervenções dos EUA na América Latina",
+   "t": "Miguel Díaz-Canel conversou por telefone com Putin após ataques dos EUA em Cuba, segundo o Kremlin",
    "f": 3,
    "u": false
   },
   {
-   "t": "Trump rejeita alegações de que os ataques a Cuba violaram o direito internacional",
+   "t": "Por que a economia de Cuba está em colapso",
    "f": 3,
    "u": false
   },
   {
-   "t": "Moraes nega reduzir pena de Daniel Silveira com base em Lei da Dosimetria",
-   "f": 2,
-   "u": true
-  },
-  {
-   "t": "Papa Leão XIV ganha cachorro e agora tem um chow chow no Vaticano",
+   "t": "Lula convida Luciana Santos para assumir Ministério do Empreendedorismo",
    "f": 2,
    "u": false
   },
   {
-   "t": "FAA estende restrições de voos dos EUA sobre Cuba até terça-feira (29)",
+   "t": "Rei da Espanha indica Alberto Núñez Feijóo para carga do primeiro-ministro",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "Camilo anuncia Chagas Vieira e Gilberto Carvalho na Casa Civil",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "O inseto 'parecido com Taylor Swift' e outros animais desconhecidos até 2026",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "BC cria regras para oferta de empréstimos durante pagamentos com Pix",
    "f": 2,
    "u": false
   }
