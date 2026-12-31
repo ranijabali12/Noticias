@@ -1,79 +1,79 @@
 {
- "edicao": "30/12",
+ "edicao": "31/12",
  "total": 15,
  "itens": [
   {
-   "t": "Governo cassa aposentadoria de Silvinei Vasques, ex-diretor da PRF",
+   "t": "Governo prorroga desoneração da gasolina até 31 de janeiro",
    "f": 5,
    "u": false
   },
   {
-   "t": "Inmet: alerta de grande perigo para onda de calor vai até 2 de janeiro",
-   "f": 4,
-   "u": true
-  },
-  {
-   "t": "Vorcaro passa por exame dos gânglios abdominais e segue internado em Brasília após quadro de dor",
-   "f": 4,
-   "u": false
-  },
-  {
-   "t": "Morre Diógenes, goleiro do Santos, em acidente de lancha em Búzios que deixou outras 3 vítimas; o que se sabe",
-   "f": 4,
-   "u": false
-  },
-  {
-   "t": "Clubes europeus lamentam morte do goleiro Diógenes, do Santos",
-   "f": 4,
-   "u": false
-  },
-  {
-   "t": "Papa Leão 14 pede diálogo urgente entre EUA e Cuba",
-   "f": 4,
-   "u": true
-  },
-  {
-   "t": "Bombeiros encontram oito mortos após desabamento de prédio na Alemanha",
+   "t": "Petróleo WTI sobe 5,26% e passa de US$ 80 com notícia de que Trump avalia novos ataques ao Irã",
    "f": 3,
    "u": false
   },
   {
-   "t": "Saúde aciona Força Nacional do SUS para enfrentar calor extremo no Rio",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Vídeo mostra lancha com goleiro do Santos se inclinando no mar de Búzios",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "O ataque dos EUA contra Cuba em mapas e imagens",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Corpo de goleiro do Santos chega ao IML de Cabo Frio após acidente de lancha em Búzios",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Milei e Bukele apoiam Trump no ataque a Cuba",
+   "t": "Vereadores são alvos de operação por morte de prefeito no RJ",
    "f": 3,
    "u": true
   },
   {
-   "t": "Especialistas em direito internacional dizem que ataque dos EUA a Cuba foi ilegal",
+   "t": "Aéreas dos EUA pedem que Trump não imponha tarifa de 10% sobre aeronaves brasileiras",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "Israel interroga 3 oficiais suspeitos de usar palestinos como escudos humanos em Gaza",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "Rússia e Ucrânia mantêm trégua de Ano Novo após troca de ataques letais",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "Avalanche mata ao menos 65 pessoas na Caxemira indiana",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "Moraes nega redução de pena a Bolsonaro com base na Lei da Dosimetria",
    "f": 3,
    "u": true
   },
   {
-   "t": "Para Marinho, guerras e tarifas atrapalharam emprego no Brasil",
+   "t": "Quem entra e quem sai da Esplanada no novo governo Lula",
    "f": 2,
    "u": false
   },
   {
-   "t": "Veja as últimas defesas do goleiro Diógenes com a camisa do Santos",
+   "t": "Fachin diz que 'ética' no STF será central em 2027 e fala em 'choque republicano'",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "Corpos de goleiro Diógenes e familiares mortos em acidente em Búzios são liberados pelo IML",
+   "f": 2,
+   "u": true
+  },
+  {
+   "t": "Governo anuncia R$ 100 milhões para combate a queimadas no Pará",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "Ciclone causa mortes e deixa mais de 1 milhão sem luz no RS",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "Quem é Murilo Galdino, novo ministro da Pesca e Aquicultura",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "Como funcionam os fogos de artifício do Ano Novo",
    "f": 2,
    "u": false
   }
