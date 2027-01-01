@@ -1,79 +1,79 @@
 {
- "edicao": "31/12",
+ "edicao": "01/01",
  "total": 15,
  "itens": [
   {
-   "t": "Governo prorroga desoneração da gasolina até 31 de janeiro",
+   "t": "Desabamento durante festa de Réveillon mata médica e deixa feridos em Salvador",
    "f": 5,
    "u": false
   },
   {
-   "t": "Petróleo WTI sobe 5,26% e passa de US$ 80 com notícia de que Trump avalia novos ataques ao Irã",
+   "t": "Atacante brasileiro do Mamelodi, Arthur Sales morre aos 24 anos",
+   "f": 4,
+   "u": false
+  },
+  {
+   "t": "China promete retaliar lei dos EUA que proíbe carros chineses",
+   "f": 4,
+   "u": true
+  },
+  {
+   "t": "Raúl Castro pede união em primeira manifestação após ataque dos EUA",
+   "f": 4,
+   "u": false
+  },
+  {
+   "t": "Trump diz acreditar que família Castro sairá de Cuba",
    "f": 3,
    "u": false
   },
   {
-   "t": "Vereadores são alvos de operação por morte de prefeito no RJ",
+   "t": "Por que, a partir desta sexta, quem completar 18 anos nunca mais poderá comprar cigarros no Reino Unido",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "Cartões de crédito terão novas regras a partir de janeiro",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "Trabalhador é internado após sofrer queda durante montagem de estrutura para a posse de Lula",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "Fux propõe limitar decisões individuais no STF e extinguir Turmas",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "Bombeiros fazem buscas por três desaparecidos após naufrágio em Cabo Frio, no Rio de Janeiro",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "Novos ataques israelenses matam 15 pessoas na Faixa de Gaza",
    "f": 3,
    "u": true
   },
   {
-   "t": "Aéreas dos EUA pedem que Trump não imponha tarifa de 10% sobre aeronaves brasileiras",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Israel interroga 3 oficiais suspeitos de usar palestinos como escudos humanos em Gaza",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Rússia e Ucrânia mantêm trégua de Ano Novo após troca de ataques letais",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Avalanche mata ao menos 65 pessoas na Caxemira indiana",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Moraes nega redução de pena a Bolsonaro com base na Lei da Dosimetria",
-   "f": 3,
-   "u": true
-  },
-  {
-   "t": "Quem entra e quem sai da Esplanada no novo governo Lula",
+   "t": "BYD encerra 2026 como 4ª maior montadora do Brasil, quase dobrando participação",
    "f": 2,
    "u": false
   },
   {
-   "t": "Fachin diz que 'ética' no STF será central em 2027 e fala em 'choque republicano'",
+   "t": "Veja seis dicas de como cumprir suas metas para 2027",
    "f": 2,
    "u": false
   },
   {
-   "t": "Corpos de goleiro Diógenes e familiares mortos em acidente em Búzios são liberados pelo IML",
-   "f": 2,
-   "u": true
-  },
-  {
-   "t": "Governo anuncia R$ 100 milhões para combate a queimadas no Pará",
+   "t": "Cuba e Nicarágua dependem da China para drones, diz inteligência dos EUA",
    "f": 2,
    "u": false
   },
   {
-   "t": "Ciclone causa mortes e deixa mais de 1 milhão sem luz no RS",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "Quem é Murilo Galdino, novo ministro da Pesca e Aquicultura",
-   "f": 2,
-   "u": false
-  },
-  {
-   "t": "Como funcionam os fogos de artifício do Ano Novo",
+   "t": "Trump descarta ataque iminente ao Irã, mas diz que país está ‘se comportando mal’",
    "f": 2,
    "u": false
   }
