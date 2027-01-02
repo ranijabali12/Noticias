@@ -1,79 +1,79 @@
 {
- "edicao": "01/01",
+ "edicao": "02/01",
  "total": 15,
  "itens": [
   {
-   "t": "Desabamento durante festa de Réveillon mata médica e deixa feridos em Salvador",
-   "f": 5,
-   "u": false
-  },
-  {
-   "t": "Atacante brasileiro do Mamelodi, Arthur Sales morre aos 24 anos",
-   "f": 4,
-   "u": false
-  },
-  {
-   "t": "China promete retaliar lei dos EUA que proíbe carros chineses",
-   "f": 4,
+   "t": "Rússia condena ataque de EUA e Israel ao Irã",
+   "f": 11,
    "u": true
   },
   {
-   "t": "Raúl Castro pede união em primeira manifestação após ataque dos EUA",
-   "f": 4,
-   "u": false
-  },
-  {
-   "t": "Trump diz acreditar que família Castro sairá de Cuba",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Por que, a partir desta sexta, quem completar 18 anos nunca mais poderá comprar cigarros no Reino Unido",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Cartões de crédito terão novas regras a partir de janeiro",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Trabalhador é internado após sofrer queda durante montagem de estrutura para a posse de Lula",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Fux propõe limitar decisões individuais no STF e extinguir Turmas",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Bombeiros fazem buscas por três desaparecidos após naufrágio em Cabo Frio, no Rio de Janeiro",
-   "f": 3,
-   "u": false
-  },
-  {
-   "t": "Novos ataques israelenses matam 15 pessoas na Faixa de Gaza",
-   "f": 3,
+   "t": "Fachin propõe reunião no STF para discutir mudanças no regimento e limites a decisões monocráticas",
+   "f": 7,
    "u": true
   },
   {
-   "t": "BYD encerra 2026 como 4ª maior montadora do Brasil, quase dobrando participação",
+   "t": "EUA lançam \"mãe de todas as bombas\" no Irã",
+   "f": 6,
+   "u": false
+  },
+  {
+   "t": "EUA vão “continuar” guerra até que o Irã “nunca tenha uma arma nuclear”, diz Trump",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "Irã ataca embaixadas dos EUA no Iraque, Arábia Saudita e Qatar",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "Israel fecha espaço aéreo após ataques ao Irã e suspende voos no país",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "Israel tentou matar o líder supremo do Irã, Mojtaba Khamenei, diz Axios",
+   "f": 3,
+   "u": false
+  },
+  {
+   "t": "Cinco embaixadas dos EUA são atacadas no Oriente Médio",
    "f": 2,
    "u": false
   },
   {
-   "t": "Veja seis dicas de como cumprir suas metas para 2027",
+   "t": "Trump diz que ataques ao Irã continuarão até ‘vitória total’ e descarta recuo",
    "f": 2,
    "u": false
   },
   {
-   "t": "Cuba e Nicarágua dependem da China para drones, diz inteligência dos EUA",
+   "t": "Macron convoca conselho de defesa após ataque de Israel e EUA",
    "f": 2,
    "u": false
   },
   {
-   "t": "Trump descarta ataque iminente ao Irã, mas diz que país está ‘se comportando mal’",
+   "t": "“Não vamos abandonar nenhuma guerra”, diz Trump sobre o Irã",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "EUA e Israel ainda avaliam se ataques mataram Líder Supremo do Irã",
+   "f": 2,
+   "u": false
+  },
+  {
+   "t": "Quase 18 mil clientes ainda seguem sem energia no Rio de Janeiro",
+   "f": 2,
+   "u": true
+  },
+  {
+   "t": "Democratas dos EUA anunciam projeto para encerrar guerra no Irã",
+   "f": 2,
+   "u": true
+  },
+  {
+   "t": "Brighton vence, assume vice-liderança e interrompe recuperação do United",
    "f": 2,
    "u": false
   }
